@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-03",
+  "period": "2026-12-03",
+  "summary": {
+    "added": 1,
+    "removed": 0,
+    "updated": 0
+  },
+  "additions": [
+    {
+      "uid": 59177,
+      "name": "Butt Omer Farooq",
+      "entry_type": "Individual",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "countries": [
+        "AE"
+      ],
+      "list_type": "SDN",
+      "dob": "1977-03-17",
+      "nationalities": [],
+      "aliases": [
+        "Butt Umar Farooq"
+      ],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "AH3493624",
+          "country": "Pakistan"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Dubai",
+          "country": "AE"
+        }
+      ]
+    }
+  ],
+  "removals": [],
+  "updates": []
+}

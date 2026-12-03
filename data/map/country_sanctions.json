@@ -1354,8 +1354,8 @@
     "daily_removed": 0
   },
   "AE": {
-    "total": 785,
-    "sdn": 785,
+    "total": 786,
+    "sdn": 786,
     "consolidated": 0,
     "programs": [
       "IRAQ2",
@@ -1392,7 +1392,7 @@
       "PAIPA",
       "CAATSA - RUSSIA"
     ],
-    "daily_added": 0,
+    "daily_added": 1,
     "daily_removed": 0
   },
   "DO": {
