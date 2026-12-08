@@ -2,9 +2,9 @@
   "period_start": "2026-11-24",
   "period_end": "2026-12-08",
   "window_days": 15,
-  "total_additions": 1,
-  "total_removals": 63,
-  "total_updates": 6,
+  "total_additions": 36,
+  "total_removals": 2,
+  "total_updates": 0,
   "days": [
     {
       "date": "2026-11-24",
@@ -92,9 +92,9 @@
     },
     {
       "date": "2026-12-08",
-      "additions": 0,
-      "removals": 63,
-      "updates": 6
+      "additions": 35,
+      "removals": 2,
+      "updates": 0
     }
   ]
 }

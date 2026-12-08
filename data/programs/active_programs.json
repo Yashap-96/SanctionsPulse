@@ -3,31 +3,31 @@
     {
       "code": "RUSSIA-EO14024",
       "name": "Russia Harmful Activities",
-      "entry_count_sdn": 6346,
+      "entry_count_sdn": 6345,
       "entry_count_consolidated": 96,
       "last_updated": "2026-12-08",
       "daily_added": 0,
-      "daily_removed": 0,
+      "daily_removed": 1,
       "description": "Targets Russia for malicious cyber activities, election interference, transnational corruption, and undermining international institutions."
     },
     {
       "code": "SDGT",
       "name": "Global Terrorism",
-      "entry_count_sdn": 3371,
+      "entry_count_sdn": 3380,
       "entry_count_consolidated": 3,
       "last_updated": "2026-12-08",
-      "daily_added": 0,
+      "daily_added": 10,
       "daily_removed": 1,
       "description": "Targets individuals and entities that commit, threaten, or support terrorism designated under Executive Order 13224."
     },
     {
       "code": "IFSR",
       "name": "Iran Financial Regulations",
-      "entry_count_sdn": 1622,
+      "entry_count_sdn": 1623,
       "entry_count_consolidated": 0,
       "last_updated": "2026-12-08",
-      "daily_added": 0,
-      "daily_removed": 1,
+      "daily_added": 1,
+      "daily_removed": 0,
       "description": "Targets foreign financial institutions that facilitate transactions for sanctioned Iranian entities."
     },
     {
@@ -37,7 +37,7 @@
       "entry_count_consolidated": 0,
       "last_updated": "2026-12-08",
       "daily_added": 0,
-      "daily_removed": 16,
+      "daily_removed": 0,
       "description": "Targets the most significant foreign narcotics kingpins and their networks under the Kingpin Act."
     },
     {
@@ -47,17 +47,17 @@
       "entry_count_consolidated": 0,
       "last_updated": "2026-12-08",
       "daily_added": 0,
-      "daily_removed": 1,
+      "daily_removed": 0,
       "description": "Targets entities contributing to the proliferation of weapons of mass destruction and their means of delivery."
     },
     {
       "code": "IRAN-EO13902",
       "name": "Iran Industrial Sectors",
-      "entry_count_sdn": 1125,
+      "entry_count_sdn": 1149,
       "entry_count_consolidated": 1,
       "last_updated": "2026-12-08",
-      "daily_added": 0,
-      "daily_removed": 6,
+      "daily_added": 24,
+      "daily_removed": 0,
       "description": "Targets additional sectors of Iran's economy including construction and manufacturing."
     },
     {
@@ -73,11 +73,11 @@
     {
       "code": "ILLICIT-DRUGS-EO14059",
       "name": "Illicit Drug Trade",
-      "entry_count_sdn": 808,
+      "entry_count_sdn": 807,
       "entry_count_consolidated": 1,
       "last_updated": "2026-12-08",
       "daily_added": 0,
-      "daily_removed": 0,
+      "daily_removed": 1,
       "description": "Targets international traffickers of illicit drugs including fentanyl and synthetic opioids."
     },
     {
@@ -97,7 +97,7 @@
       "entry_count_consolidated": 0,
       "last_updated": "2026-12-08",
       "daily_added": 0,
-      "daily_removed": 1,
+      "daily_removed": 0,
       "description": "Comprehensive sanctions targeting Iran's nuclear program, support for terrorism, and human rights violations."
     },
     {
@@ -227,7 +227,7 @@
       "entry_count_consolidated": 0,
       "last_updated": "2026-12-08",
       "daily_added": 0,
-      "daily_removed": 7,
+      "daily_removed": 0,
       "description": "Targets persons undermining peace, security, and stability in the Western Balkans region."
     },
     {
@@ -367,7 +367,7 @@
       "entry_count_consolidated": 0,
       "last_updated": "2026-12-08",
       "daily_added": 0,
-      "daily_removed": 1,
+      "daily_removed": 0,
       "description": "Targets persons responsible for undermining democratic institutions and human rights in Nicaragua."
     },
     {
@@ -497,7 +497,7 @@
       "entry_count_consolidated": 0,
       "last_updated": "2026-12-08",
       "daily_added": 0,
-      "daily_removed": 1,
+      "daily_removed": 0,
       "description": "Targets persons threatening the peace, security, and stability of Somalia including Al-Shabaab militants."
     },
     {
@@ -537,7 +537,7 @@
       "entry_count_consolidated": 0,
       "last_updated": "2026-12-08",
       "daily_added": 0,
-      "daily_removed": 29,
+      "daily_removed": 0,
       "description": "Targets significant foreign narcotics traffickers and their organizations under the Foreign Narcotics Kingpin Designation Act."
     },
     {
@@ -563,10 +563,10 @@
     {
       "code": "CAATSA - IRAN",
       "name": "CAATSA Iran",
-      "entry_count_sdn": 20,
+      "entry_count_sdn": 21,
       "entry_count_consolidated": 0,
       "last_updated": "2026-12-08",
-      "daily_added": 0,
+      "daily_added": 1,
       "daily_removed": 0,
       "description": "CAATSA provisions targeting Iran's ballistic missile program and support for terrorism."
     },
@@ -687,7 +687,7 @@
       "entry_count_consolidated": 0,
       "last_updated": "2026-12-08",
       "daily_added": 0,
-      "daily_removed": 1,
+      "daily_removed": 0,
       "description": "Targets persons responsible for genocide, war crimes, and human rights abuses in the Darfur region of Sudan."
     },
     {

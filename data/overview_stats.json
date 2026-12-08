@@ -1,24 +1,24 @@
 {
   "entry_types": {
-    "Entity": 10484,
-    "Individual": 7665,
-    "Vessel": 1562,
+    "Entity": 10504,
+    "Individual": 7676,
+    "Vessel": 1564,
     "Aircraft": 342
   },
   "id_documents": {
-    "entries": 14389,
-    "total": 23875
+    "entries": 14419,
+    "total": 23912
   },
   "crypto_wallets": {
     "entries": 114,
     "total": 1079
   },
   "aliases": {
-    "entries": 12651,
-    "total": 31997
+    "entries": 12665,
+    "total": 32017
   },
   "addresses": {
-    "entries": 13282,
-    "total": 18504
+    "entries": 13305,
+    "total": 18529
   }
 }
