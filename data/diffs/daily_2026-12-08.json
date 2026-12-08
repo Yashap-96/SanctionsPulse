@@ -1,0 +1,2124 @@
+{
+  "date": "2026-12-08",
+  "period": "2026-12-08",
+  "summary": {
+    "added": 0,
+    "removed": 63,
+    "updated": 6
+  },
+  "additions": [],
+  "removals": [
+    {
+      "uid": 7283,
+      "name": "AGRICOLA DOIMA DEL NORTE DEL VALLE LTDA.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800144713-3",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Carrera 4 No. 12-20 of. 206",
+          "city": "Cartago",
+          "state": "Valle",
+          "country": "CO"
+        },
+        {
+          "address1": "Km 12 Via Santa Ana Molina, Hacienda Doima",
+          "city": "Cartago",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7284,
+      "name": "AGROPECUARIA MIRALINDO S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "836000446-4",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Carrera 8N No. 17A-12",
+          "city": "Cartago",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7286,
+      "name": "GANADERIA EL VERGEL LTDA.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800146295-5",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Carrera 4 No. 12-20 of. 206",
+          "city": "Cartago,Valle",
+          "country": "CO"
+        },
+        {
+          "address1": "Km 7 Via Cartago-Obando, Hacienda El Vergel",
+          "city": "Cartago",
+          "state": "Valle",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7287,
+      "name": "GANADERIAS BILBAO LTDA.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800146290-9",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Carrera 4 No. 12-20 of. 206",
+          "city": "Cartago",
+          "state": "Valle",
+          "country": "CO"
+        },
+        {
+          "address1": "Km 7 Via Cartago-Obando, Hacienda El Vergel",
+          "city": "Cartago",
+          "state": "Valle",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7288,
+      "name": "INMOBILIARIA EL ESCORIAL LTDA.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800146869-2",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Carrera 4 No. 12-20 of. 206",
+          "city": "Cartago",
+          "state": "Valle",
+          "country": "CO"
+        },
+        {
+          "address1": "Carrera 5 No. 18-20 Local 12",
+          "city": "Cartago",
+          "state": "Valle",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7289,
+      "name": "INMOBILIARIA LINARES LTDA.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800146860-7",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Carrera 4 No. 12-20 of. 206",
+          "city": "Cartago",
+          "state": "Valle",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7290,
+      "name": "INMOBILIARIA PASADENA LTDA.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800146861-4",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Carrera 4 No. 12-20 of. 206",
+          "city": "Cartago",
+          "state": "Valle",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7291,
+      "name": "INVERSIONES LA QUINTA Y CIA. LTDA.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800160387-2",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Diagonal 29 No. 36-10 of. 801",
+          "city": "Cali",
+          "country": "CO"
+        },
+        {
+          "address1": "Diagonal 27 No. 27-104",
+          "city": "Cali",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7292,
+      "name": "LADRILLERA LA CANDELARIA LTDA.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800119741-4",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Avenida 6 Norte No. 17N-92, of. 514",
+          "city": "Cali",
+          "country": "CO"
+        },
+        {
+          "address1": "Correg. Buchitolo, Vereda Tres Esquinas",
+          "city": "Candelaria",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7293,
+      "name": "MONTOYA LUNA E HIJOS Y CIA. S.C.S.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800077316-5",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Carrera 85B No. 13A-136",
+          "city": "Cali",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7294,
+      "name": "ORGANIZACION LUIS HERNANDO GOMEZ BUSTAMANTE Y CIA S.C.S.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800140477-1",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Carrera 4 No. 12-20 of. 206",
+          "city": "Cartago",
+          "state": "Valle",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7295,
+      "name": "VISCAYA LTDA.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "VIZCAYA LTDA."
+      ],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800054357-8",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Carrera 3 No. 11-99",
+          "city": "Cartago",
+          "state": "Valle",
+          "country": "CO"
+        },
+        {
+          "address1": "Carrera 4 No. 12-20 of. 206",
+          "city": "Cartago",
+          "state": "Valle",
+          "country": "CO"
+        },
+        {
+          "address1": "Km 7 Via Cartago-Obando, Hacienda El Vergel",
+          "city": "Cartago",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7302,
+      "name": "GOMEZ APONTE Laura Victoria",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": "1965-10-31",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Cedula No.",
+          "number": "31937650",
+          "country": "Colombia"
+        },
+        {
+          "type": "Passport",
+          "number": "31937650",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Carrera 4A No. 63N-29",
+          "city": "Cali",
+          "country": "CO"
+        },
+        {
+          "address1": "c/o LADRILLERA LA CANDELARIA LTDA.",
+          "city": "Cali",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7308,
+      "name": "HURTADO ROMERO Jairo Jose",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Cedula No.",
+          "number": "13809079",
+          "country": "Colombia"
+        },
+        {
+          "type": "Passport",
+          "number": "13809079",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Carrera 42 No. 5B-81",
+          "city": "Cali",
+          "country": "CO"
+        },
+        {
+          "address1": "Carrera 8N No. 17A-12",
+          "city": "Cartago",
+          "country": "CO"
+        },
+        {
+          "address1": "c/o ARIZONA S.A.",
+          "city": "Cartago",
+          "country": "CO"
+        },
+        {
+          "address1": "c/o MAQUINARIA TECNICA Y TIERRAS LTDA.",
+          "city": "Cali",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7316,
+      "name": "RUIZ CASTANO Maria Helena",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": "1970-11-17",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Cedula No.",
+          "number": "66901635",
+          "country": "Colombia"
+        },
+        {
+          "type": "Passport",
+          "number": "66901635",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "c/o LADRILLERA LA CANDELARIA LTDA.",
+          "city": "Cali",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7576,
+      "name": "BANANERA AGRICOLA S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "BANAGRICOLA S.A."
+      ],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800142651-6",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Carrera 2B No. 26-12",
+          "city": "Santa Marta",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7580,
+      "name": "COMPANIA DE FOMENTO MERCANTIL S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800124589-0",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Avenida 7 Norte No. 23N-81",
+          "city": "Cali",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7581,
+      "name": "CONSTRUCCIONES PROGRESO DEL PUERTO S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "CONPUERTO S.A."
+      ],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "817000779-2",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Calle 12A No. 26-22",
+          "city": "Puerto Tejada",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7583,
+      "name": "CREDISA S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "COMERCIALIZADORA AUTOMOTRIZ S.A."
+      ],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800065773-6",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Avenida 7 Norte No. 23N-81",
+          "city": "Cali",
+          "country": "CO"
+        },
+        {
+          "address1": "Avenida 7 Norte No. 23-77",
+          "city": "Cali",
+          "country": "CO"
+        },
+        {
+          "address1": "Carrera 7D Bis No. 68-58",
+          "city": "Cali",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7584,
+      "name": "CRIADERO LA LUISA E.U.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "INDUSTRIA AGROPECUARIA SANTA ELENA LTDA."
+      ],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "860503330-5",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Avenida 7 Norte No. 23N-81",
+          "city": "Cali",
+          "country": "CO"
+        },
+        {
+          "address1": "Avenida 7 Norte No. 23-77",
+          "city": "Cali",
+          "country": "CO"
+        },
+        {
+          "address1": "Calle 15 No. 26-400",
+          "city": "Cali",
+          "country": "CO"
+        },
+        {
+          "address1": "Jamundi",
+          "city": "Valle",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7585,
+      "name": "DRAGADOS Y MUELLES GAVIOTA LTDA.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800173053-4",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Km. 5 Carretera Simon Bolivar",
+          "city": "Buenaventura",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7593,
+      "name": "MIRA E.U.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "805009267-0",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Avenida 8 Norte No. 10-91 Ofc. 301",
+          "city": "Cali",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7595,
+      "name": "OCCIDENTAL DE PAPELES LTDA.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "OCCIPAPEL LTDA."
+      ],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "805017535-3",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Avenida 2D No. 24N-06",
+          "city": "Cali",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7600,
+      "name": "UNIDAS S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800080688-0",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Avenida 7 Norte No. 23N-81",
+          "city": "Cali",
+          "country": "CO"
+        },
+        {
+          "address1": "Avenida 7 Norte No. 23-74",
+          "city": "Cali",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7631,
+      "name": "TODOBOLSAS Y COLSOBRES",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "RODRIGUEZ CARRENO LTDA. TODO BOLSAS Y COLSOBRES"
+      ],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "860053774-1",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Carrera 20 No. 66-34",
+          "city": "Bogota",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 7665,
+      "name": "BRDJANIN Radoslav",
+      "entry_type": "Individual",
+      "programs": [
+        "BALKANS"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": "1948-02-09",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 7688,
+      "name": "HADZIHASANOVIC Enver",
+      "entry_type": "Individual",
+      "programs": [
+        "BALKANS"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": "1950-07-07",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 7745,
+      "name": "MORINA Xhavit",
+      "entry_type": "Individual",
+      "programs": [
+        "BALKANS"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": "1963-09-13",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 7753,
+      "name": "NALETILIC Mladen",
+      "entry_type": "Individual",
+      "programs": [
+        "BALKANS"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": "1946-12-01",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 7766,
+      "name": "PAVKOVIC Nebojsa",
+      "entry_type": "Individual",
+      "programs": [
+        "BALKANS"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": "1946-04-10",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 7814,
+      "name": "ZARIC Simo",
+      "entry_type": "Individual",
+      "programs": [
+        "BALKANS"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": "1948-07-25",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 7819,
+      "name": "DIAS DE MENDONCA Leonardo",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": "1963-01-12",
+      "nationalities": [],
+      "aliases": [
+        "DIAS MENDONA Leonardo",
+        "DIAZ MENDONCA Leonardo"
+      ],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 8118,
+      "name": "KUJUNDZIC Predrag",
+      "entry_type": "Individual",
+      "programs": [
+        "BALKANS"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": "1961-01-30",
+      "nationalities": [],
+      "aliases": [
+        "Predo"
+      ],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 9993,
+      "name": "CANO ALZATE Yolanda Sofia",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": "1957-04-25",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Cedula No.",
+          "number": "31399608",
+          "country": "Colombia"
+        },
+        {
+          "type": "Passport",
+          "number": "AH506324",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "c/o GAVIOTAS LTDA.",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 10001,
+      "name": "INVERSIONES MACARNIC PATINO Y CIA S.C.S.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "816005011-4",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Calle 19 No. 9-50",
+          "address2": "Ofc. 505",
+          "city": "Pereira",
+          "state": "Risaralda",
+          "country": "CO"
+        },
+        {
+          "address1": "Carrera 8 No. 23-09",
+          "address2": "Ofc. 903",
+          "city": "Pereira",
+          "state": "Risaralda",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 10003,
+      "name": "GOMEZ MARIN LTDA.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800102465-1",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Km. 2 Via al Amprao",
+          "city": "Ansermanuevo",
+          "state": "Valle",
+          "country": "CO"
+        },
+        {
+          "address1": "Km. 2 Via al Amparo",
+          "city": "Cartago",
+          "state": "Valle",
+          "country": "CO"
+        },
+        {
+          "address1": "Calle 16 No. 1N-74",
+          "city": "Cartago",
+          "state": "Valle",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 10004,
+      "name": "GAVIOTAS LTDA.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNT"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "MOTEL CAMPO AMOR",
+        "HOTEL SIN PECADOS",
+        "HOTEL SIN PK2"
+      ],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "800032092-7",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Calle 4A No. 21-34 Circunvalar",
+          "city": "Cartago",
+          "state": "Valle",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 10369,
+      "name": "AZZA AIR TRANSPORT COMPANY LTD.",
+      "entry_type": "Entity",
+      "programs": [
+        "DARFUR"
+      ],
+      "countries": [
+        "SD"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "AZZA TRANSPORT",
+        "AZZA AVIATION COMPANY"
+      ],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "German Culture Center",
+          "address2": "McNimer Street",
+          "address3": "P. O. Box 11586",
+          "city": "Khartoum",
+          "country": "SD"
+        }
+      ]
+    },
+    {
+      "uid": 10899,
+      "name": "BELTRAN LEYVA Marcos Arturo",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1961-09-27",
+      "nationalities": [],
+      "aliases": [
+        "BELTRAN LEYVA Arturo",
+        "EL FANTASMA",
+        "EL BARBAS",
+        "BELTRAN LEYVA Arturo Guzman"
+      ],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Avenida Juan de la Barrera No. 1970, Colonia Burocrata",
+          "city": "Culiacan",
+          "state": "Sinaloa",
+          "country": "MX"
+        },
+        {
+          "address1": "Calle Francisco Marquez, Colonia Chapultepec",
+          "city": "Culiacan",
+          "state": "Sinaloa",
+          "country": "MX"
+        },
+        {
+          "address1": "Calle Cerro, Colinas de San Miguel",
+          "city": "Culiacan",
+          "state": "Sinaloa",
+          "country": "MX"
+        },
+        {
+          "city": "Monterrey",
+          "state": "Nuevo Leon",
+          "country": "MX"
+        },
+        {
+          "city": "Nogales",
+          "state": "Sonora",
+          "country": "MX"
+        },
+        {
+          "city": "Tijuana",
+          "state": "Baja California",
+          "country": "MX"
+        },
+        {
+          "city": "Acapulco",
+          "state": "Guerrero",
+          "country": "MX"
+        },
+        {
+          "city": "Nuevo Leon",
+          "state": "Nuevo Leon",
+          "country": "MX"
+        },
+        {
+          "city": "Guamuchil",
+          "state": "Sinaloa",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 11530,
+      "name": "CARDENAS GUILLEN Ezequiel",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1962-03-05",
+      "nationalities": [],
+      "aliases": [
+        "CARDENAS GUILLEN Antonio Ezequiel"
+      ],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "CAGE620305HTSRLZ08",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Calle Maples Y Abeto",
+          "address2": "Fraccionamiento Las Arboleras",
+          "city": "Matamoros",
+          "state": "Tamaulipas",
+          "country": "MX"
+        },
+        {
+          "address1": "Calle Cerro de Tepeyac No. 33",
+          "address2": "Colonia Lucio Blanco",
+          "city": "Matamoros",
+          "state": "Tamaulipas",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 11700,
+      "name": "CONTRERAS NOVOA Hector",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1968-09-16",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "CONH680916HJCNVC05",
+          "country": "Mexico"
+        },
+        {
+          "type": "Passport",
+          "number": "03140180849",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Avenida Chapalita No. 1015",
+          "city": "Zapopan",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 11726,
+      "name": "BELTRAN LEYVA Hector",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1960-01-01",
+      "nationalities": [],
+      "aliases": [
+        "RIVERA MUNOZ Alonso",
+        "BELTRAN LEYVA Mario Alberto"
+      ],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 11833,
+      "name": "GUERRERO CASTILLO Pedro Oliveiro",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": "1970-02-28",
+      "nationalities": [],
+      "aliases": [
+        "CUCHILLO"
+      ],
+      "ids": [
+        {
+          "type": "Cedula No.",
+          "number": "17355451",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 11868,
+      "name": "EJERCITO REVOLUCIONARIO POPULAR ANTITERRORISTA DE COLOMBIA",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "ERPAC",
+        "PEOPLE'S REVOLUTIONARY ANTI-TERRORIST ARMY OF COLOMBIA"
+      ],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 11920,
+      "name": "PENA MENDOZA Sergio",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1973-01-25",
+      "nationalities": [],
+      "aliases": [
+        "PENA MENDOZA Sergio Arturo Sanchez",
+        "PENA SOLIS Sergio",
+        "MENDOZA PENA Sergio",
+        "SOLIS Rene Carlos",
+        "LOPEZ Antonio Santiago"
+      ],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Miguel Hidalgo 410",
+          "address3": "Concordia",
+          "city": "Nuevo Laredo",
+          "state": "Tamaulipas",
+          "country": "MX"
+        },
+        {
+          "address1": "Calle Decima",
+          "address3": "Colonia Las Fuentes",
+          "city": "Reynosa",
+          "state": "Tamaulipas",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 11926,
+      "name": "CASTREJON PENA Victor Nazario",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1972-05-05",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 11948,
+      "name": "REYES ENRIQUEZ Luis",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1973-06-21",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "REEL730621HVZYNS07",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 12309,
+      "name": "ALVAREZ ZEPEDA Alfredo",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1977-09-12",
+      "nationalities": [],
+      "aliases": [
+        "ONTIVEROS RIOS Gabino",
+        "RODRIGO ALVAREZ Sacarias"
+      ],
+      "ids": [
+        {
+          "type": "Credencial electoral",
+          "number": "RDALSC77091210H700",
+          "country": "Mexico"
+        },
+        {
+          "type": "C.U.R.P.",
+          "number": "OIRG810219HSLNSB09",
+          "country": "Mexico"
+        },
+        {
+          "type": "C.U.R.P.",
+          "number": "ROAS770912HDGDLC02",
+          "country": "Mexico"
+        },
+        {
+          "type": "R.F.C.",
+          "number": "OIRG810219GGA",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "C. Paloma 903",
+          "address2": "Col. Fatima",
+          "city": "Durango",
+          "state": "Durango",
+          "postal_code": "C.P. 34080",
+          "country": "MX"
+        },
+        {
+          "address1": "Colonia San Jose del Barranco",
+          "city": "Badiraguato",
+          "state": "Sinaloa",
+          "country": "MX"
+        },
+        {
+          "address1": "Boulevard Jesus Kumate Rodriguez",
+          "address2": "Kilometro 2 Edificio 2",
+          "address3": "Colonia Rincon del Valle",
+          "city": "Culiacan",
+          "state": "Sinaloa",
+          "postal_code": "C.P. 80155",
+          "country": "MX"
+        },
+        {
+          "address1": "Calle Loc Cospita S/N",
+          "address2": "Colonia Loc Cospita",
+          "city": "Culiacan",
+          "state": "Sinaloa",
+          "postal_code": "C.P. 80000",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 12416,
+      "name": "MOLANO TORRES Deysi Yamile",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": "1986-08-23",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Cedula No.",
+          "number": "1123530588",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Calle 12 No. 10A-60",
+          "city": "Fuente de Oro",
+          "state": "Meta",
+          "country": "CO"
+        },
+        {
+          "city": "San Jose del Guaviare",
+          "country": "CO"
+        },
+        {
+          "city": "Villavicencio",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 12423,
+      "name": "DORIA CASTILLO Danit Dario",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": "1971-01-12",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Cedula No.",
+          "number": "8048598",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "c/o INVERSIONES MINERAS H.D. EMPRESA UNIPERSONAL",
+          "city": "Caucasia",
+          "state": "Antioquia",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 12440,
+      "name": "INVERSIONES MINERAS H.D. EMPRESA UNIPERSONAL",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "NIT #",
+          "number": "811008231-3",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Calle 16 No. 15-09",
+          "city": "Caucasia",
+          "state": "Antioquia",
+          "country": "CO"
+        },
+        {
+          "address1": "Carrera 2A No. 19-15",
+          "city": "Caucasia",
+          "state": "Antioquia",
+          "country": "CO"
+        }
+      ]
+    },
+    {
+      "uid": 12487,
+      "name": "RODRIGUEZ OLIVERA Miguel",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1976-08-11",
+      "nationalities": [],
+      "aliases": [
+        "MORFIN RODRIGUEZ Miguel"
+      ],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "ROOM760811HJCDLG00",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "C Simon Blvd. No. 47",
+          "address2": "Col Aviacio",
+          "city": "Tijuana",
+          "state": "Baja California",
+          "country": "MX"
+        },
+        {
+          "address1": "Vereda del Canario 1",
+          "city": "Guadalajara",
+          "state": "Jalisco",
+          "country": "MX"
+        },
+        {
+          "address1": "Sendero Las Acacias 92",
+          "city": "Guadalajara",
+          "state": "Jalisco",
+          "country": "MX"
+        },
+        {
+          "address1": "Puerto de Hierro",
+          "city": "Zapopan",
+          "state": "Jalisco",
+          "country": "MX"
+        },
+        {
+          "city": "Puerto Vallarta",
+          "state": "Jalisco",
+          "country": "MX"
+        },
+        {
+          "address1": "Fraccionamiento Santa Isabel",
+          "address2": "Paseo San Eliseo 1695",
+          "city": "Zapopan",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 12751,
+      "name": "TORRES FELIX Manuel",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1954-02-28",
+      "nationalities": [],
+      "aliases": [
+        "FELIX FELIX Manuel",
+        "TORRES Manuel J",
+        "TORRES FELIX Manuel De Jesus",
+        "TORRES Manuel Felix",
+        "M1",
+        "EL ONDEADO"
+      ],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "state": "Sinaloa",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 13367,
+      "name": "ABD EL-RAHMAN Suhayl Salim",
+      "entry_type": "Individual",
+      "programs": [
+        "SOMALIA"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": "1984-06-17",
+      "nationalities": [],
+      "aliases": [
+        "MUHAMMAD Suhayl Salim",
+        "AL-SUDANI Abu Faris",
+        "FARIS Abu",
+        "ZAYN Haytham",
+        "ABDURAHAMAN Suhayl",
+        "MUHAMMAD Sahib",
+        "UL-ABIDEEN Zain",
+        "Sundus",
+        "Saba",
+        "Sana",
+        "SALIM Suhayl"
+      ],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "C0004350",
+          "country": ""
+        },
+        {
+          "type": "Personal ID Card",
+          "number": "A00710804",
+          "country": ""
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 25355,
+      "name": "KHURAN",
+      "entry_type": "Vessel",
+      "programs": [
+        "IRAN",
+        "NPWMD",
+        "IFSR"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Vessel Registration Identification",
+          "number": "IMO 9032666",
+          "country": ""
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 29670,
+      "name": "Oquist Kelley Paul Herbert",
+      "entry_type": "Individual",
+      "programs": [
+        "NICARAGUA"
+      ],
+      "countries": [
+        "NI"
+      ],
+      "list_type": "SDN",
+      "dob": "1943-10-19",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "A00001478",
+          "country": "Nicaragua"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Managua",
+          "country": "NI"
+        }
+      ]
+    },
+    {
+      "uid": 50101,
+      "name": "DIVINE POWER",
+      "entry_type": "Vessel",
+      "programs": [
+        "SDGT"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "MMSI",
+          "number": "511101150",
+          "country": ""
+        },
+        {
+          "type": "Vessel Registration Identification",
+          "number": "IMO 9171357",
+          "country": ""
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 53889,
+      "name": "GLOBAL STAR",
+      "entry_type": "Vessel",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Vessel Registration Identification",
+          "number": "IMO 9164500",
+          "country": ""
+        },
+        {
+          "type": "MMSI",
+          "number": "354068000",
+          "country": ""
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 54799,
+      "name": "URANUS",
+      "entry_type": "Vessel",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "AZTEC",
+        "NECLEUS"
+      ],
+      "ids": [
+        {
+          "type": "MMSI",
+          "number": "636014160",
+          "country": ""
+        },
+        {
+          "type": "Vessel Registration Identification",
+          "number": "IMO 9248485",
+          "country": ""
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 56549,
+      "name": "Kurdos",
+      "entry_type": "Vessel",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Vessel Registration Identification",
+          "number": "IMO 9236731",
+          "country": ""
+        },
+        {
+          "type": "MMSI",
+          "number": "511101920",
+          "country": ""
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 56644,
+      "name": "DIANA",
+      "entry_type": "Vessel",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "MMSI",
+          "number": "339000161",
+          "country": ""
+        },
+        {
+          "type": "Vessel Registration Identification",
+          "number": "IMO 9255945",
+          "country": ""
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 56839,
+      "name": "AL DIAB II",
+      "entry_type": "Vessel",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "MMSI",
+          "number": "511100397",
+          "country": ""
+        },
+        {
+          "type": "Vessel Registration Identification",
+          "number": "IMO 9053816",
+          "country": ""
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 57016,
+      "name": "FELICITA",
+      "entry_type": "Vessel",
+      "programs": [
+        "IRAN-EO13902"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Vessel Registration Identification",
+          "number": "IMO 9167162",
+          "country": ""
+        },
+        {
+          "type": "MMSI",
+          "number": "620999032",
+          "country": ""
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    }
+  ],
+  "updates": [
+    {
+      "uid": 7303,
+      "name": "Viviana GOMEZ GOMEZ",
+      "changes": {
+        "name": {
+          "old": "GOMEZ GOMEZ Viviana",
+          "new": "Viviana GOMEZ GOMEZ"
+        }
+      }
+    },
+    {
+      "uid": 7304,
+      "name": "Olga GOMEZ JARAMILLO Cecilia",
+      "changes": {
+        "name": {
+          "old": "GOMEZ JARAMILLO Olga Cecilia",
+          "new": "Olga GOMEZ JARAMILLO Cecilia"
+        }
+      }
+    },
+    {
+      "uid": 7313,
+      "name": "Eugenio MONTOYA SANCHEZ",
+      "changes": {
+        "name": {
+          "old": "MONTOYA SANCHEZ Eugenio",
+          "new": "Eugenio MONTOYA SANCHEZ"
+        }
+      }
+    },
+    {
+      "uid": 7314,
+      "name": "Juan MONTOYA SANCHEZ Carlos",
+      "changes": {
+        "name": {
+          "old": "MONTOYA SANCHEZ Juan Carlos",
+          "new": "Juan MONTOYA SANCHEZ Carlos"
+        }
+      }
+    },
+    {
+      "uid": 9990,
+      "name": "Wilmer de Jesus GOMEZ BUSTAMANTE",
+      "changes": {
+        "name": {
+          "old": "GOMEZ BUSTAMANTE Wilmer de Jesus",
+          "new": "Wilmer de Jesus GOMEZ BUSTAMANTE"
+        }
+      }
+    },
+    {
+      "uid": 9996,
+      "name": "Luis GOMEZ BUSTAMANTE Alfonso",
+      "changes": {
+        "name": {
+          "old": "GOMEZ BUSTAMANTE Luis Alfonso",
+          "new": "Luis GOMEZ BUSTAMANTE Alfonso"
+        }
+      }
+    }
+  ]
+}
