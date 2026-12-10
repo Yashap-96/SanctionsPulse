@@ -45,7 +45,7 @@
       "CAATSA - RUSSIA",
       "IRAN-EO13846"
     ],
-    "daily_added": 9,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "CH": {
@@ -138,8 +138,8 @@
     "daily_removed": 0
   },
   "MX": {
-    "total": 1217,
-    "sdn": 1217,
+    "total": 1250,
+    "sdn": 1250,
     "consolidated": 0,
     "programs": [
       "CUBA",
@@ -151,8 +151,8 @@
       "GLOMAG",
       "VENEZUELA-EO13850"
     ],
-    "daily_added": 0,
-    "daily_removed": 1
+    "daily_added": 33,
+    "daily_removed": 0
   },
   "FR": {
     "total": 48,
@@ -392,7 +392,7 @@
       "PAIPA",
       "CUBA-EO14404"
     ],
-    "daily_added": 2,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "BG": {
@@ -496,7 +496,7 @@
       "IRAN-EO13902",
       "NPWMD"
     ],
-    "daily_added": 6,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "EG": {
@@ -621,7 +621,7 @@
       "ILLICIT-DRUGS-EO14059",
       "CYBER4"
     ],
-    "daily_added": 1,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "AF": {
@@ -962,8 +962,8 @@
       "CMIC-EO13959",
       "PAIPA"
     ],
-    "daily_added": 2,
-    "daily_removed": 1
+    "daily_added": 0,
+    "daily_removed": 0
   },
   "ET": {
     "total": 5,
@@ -1091,7 +1091,7 @@
       "IRAN-EO13902",
       "CAATSA - RUSSIA"
     ],
-    "daily_added": 1,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "HR": {
@@ -1392,7 +1392,7 @@
       "PAIPA",
       "CAATSA - RUSSIA"
     ],
-    "daily_added": 5,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "DO": {
@@ -1444,7 +1444,7 @@
       "VENEZUELA-EO13850",
       "CMIC-EO13959"
     ],
-    "daily_added": 1,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "BR": {
@@ -1878,7 +1878,7 @@
       "IRAN-EO13902",
       "TCO"
     ],
-    "daily_added": 1,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "HK": {
@@ -2197,7 +2197,7 @@
       "UKRAINE-EO13662",
       "VENEZUELA-EO13850"
     ],
-    "daily_added": 2,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "LR": {
@@ -2264,7 +2264,7 @@
       "UKRAINE-EO13662",
       "IFSR"
     ],
-    "daily_added": 1,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "GI": {
@@ -2513,7 +2513,7 @@
       "SDGT",
       "IRAN-EO13902"
     ],
-    "daily_added": 5,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "MV": {

@@ -1,0 +1,1081 @@
+{
+  "date": "2026-12-10",
+  "period": "2026-12-10",
+  "summary": {
+    "added": 33,
+    "removed": 0,
+    "updated": 1
+  },
+  "additions": [
+    {
+      "uid": 58877,
+      "name": "Susana GUTIERREZ AGUIRRE",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1987-05-19",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "GUAS870519MJCTGS09",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Bahia de Banderas",
+          "state": "Nayarit",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 58878,
+      "name": "RANCHO ELIZABETH",
+      "entry_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "RANCHO ELIZABETH ASADERO CAMPESTRE Y MARISCOS",
+        "ASADERO RANCHO ELIZABETH"
+      ],
+      "ids": [
+        {
+          "type": "R.F.C.",
+          "number": "GUAS870519238",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Bahia de Banderas",
+          "state": "Nayarit",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 58994,
+      "name": "Edgar Ruben Berrellez Pelayo",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1991-01-30",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "BEPE910130HJCRLD04",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Puerto Vallarta",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 58995,
+      "name": "Alberto Caballero Brousset",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1962-02-18",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "CABA620218HDFBRL07",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Guadalajara",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 58996,
+      "name": "Daniel Esperon Otero",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1983-03-16",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "EEOD830316HNESTN02",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Bahia de Banderas",
+          "state": "Nayarit",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 58998,
+      "name": "CUSTODIA REVENUE",
+      "entry_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Bahia de Banderas",
+          "state": "Nayarit",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59000,
+      "name": "HOSPEDAJE MXMAR, S.A. DE C.V.",
+      "entry_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Folio Mercantil No.",
+          "number": "N-2025042278",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Puerto Vallarta",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59001,
+      "name": "KVY LA CRUZ, S.A. DE C.V.",
+      "entry_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Folio Mercantil No.",
+          "number": "N-2022077752",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Guadalajara",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59002,
+      "name": "SERVICIOS DLMAR, S.A. DE C.V.",
+      "entry_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Folio Mercantil No.",
+          "number": "N-2025031896",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Guadalajara",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59003,
+      "name": "VACACIONES VG, S.A. DE C.V.",
+      "entry_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Folio Mercantil No.",
+          "number": "N-2024037022",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Bahia de Banderas",
+          "state": "Nayarit",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59190,
+      "name": "MEDRANO PALOMERA Roberto",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1968-06-08",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "MEPR680608HDFDLB05",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Guadalajara",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59191,
+      "name": "CUEVA COVARRUBIAS Gabriel",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1986-04-09",
+      "nationalities": [],
+      "aliases": [
+        "Gorilla"
+      ],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "CUCG860409HJCVVB08",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Zapopan",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59192,
+      "name": "CENTRO CAMBIARIO TIO SAM S.A. DE C.V.",
+      "entry_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "DOLARES BARATOS GDL"
+      ],
+      "ids": [
+        {
+          "type": "Folio Mercantil No.",
+          "number": "64332",
+          "country": "Mexico"
+        },
+        {
+          "type": "R.F.C.",
+          "number": "CCT111006JA6",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Zapopan",
+          "state": "Jalisco",
+          "country": "MX"
+        },
+        {
+          "city": "Tlajomulco de Zuniga",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59193,
+      "name": "SIDERCO S.A. DE C.V.",
+      "entry_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Folio Mercantil No.",
+          "number": "1517",
+          "country": "Mexico"
+        },
+        {
+          "type": "R.F.C.",
+          "number": "SID000209QK5",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Tonala",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59194,
+      "name": "GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V.",
+      "entry_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "GORILLA CROWN"
+      ],
+      "ids": [
+        {
+          "type": "Folio Mercantil No.",
+          "number": "N-2023035581",
+          "country": "Mexico"
+        },
+        {
+          "type": "R.F.C.",
+          "number": "GEG230329F9A",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Guadalajara",
+          "state": "Jalisco",
+          "country": "MX"
+        },
+        {
+          "city": "San PedroTlaquepaque",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59195,
+      "name": "MARANATHA RANCHO LOS CUEVA S. DE P.R. DE R.L.",
+      "entry_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Folio Mercantil No.",
+          "number": "63876",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Guadalajara",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59196,
+      "name": "MORIN FLORES Raul",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1977-12-08",
+      "nationalities": [],
+      "aliases": [
+        "Fresa"
+      ],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "MOFR771208HTSRLL07",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Bahia de Banderas",
+          "state": "Nayarit",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59197,
+      "name": "MACHUCA BAILON Jose Antonio",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1978-06-12",
+      "nationalities": [],
+      "aliases": [
+        "Vallarta"
+      ],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "MABA780612HNTCLN02",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Amatlan de Canas",
+          "state": "Nayarit",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59198,
+      "name": "OLAZABA RAZO Fernando Antonio",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1995-03-10",
+      "nationalities": [],
+      "aliases": [
+        "Peque"
+      ],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "OARF950310HNTLZR03",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Ixtlan del Rio",
+          "state": "Nayarit",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59199,
+      "name": "ROJAS GARCIA Jose Manuel",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1970-06-19",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "ROGM700619HJCJRN03",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Ixtlan del Rio",
+          "state": "Nayarit",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59200,
+      "name": "MURILLO PINEDA Jose Ranferi",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1995-03-03",
+      "nationalities": [],
+      "aliases": [
+        "Pepino",
+        "Sierra 1"
+      ],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "MUPR950303HMNRNN01",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Tequila",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59201,
+      "name": "ARELLANO SANCHEZ Eduardo",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1990-02-10",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "AESE900210HGRRND11",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 59202,
+      "name": "MURILLO PINEDA Ranferi Eduardo",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1993-07-22",
+      "nationalities": [],
+      "aliases": [
+        "Junior"
+      ],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "MUPR930722HMNRNN02",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "El Salvador",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59204,
+      "name": "MACHAIN CHAVARIN Hector Ivan",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1996-02-08",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "MACH960208HNTCHC08",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Ahuacatlan",
+          "state": "Nayarit",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59205,
+      "name": "CONEJO CHAVEZ Virginio",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1961-01-06",
+      "nationalities": [],
+      "aliases": [
+        "Don Vicky"
+      ],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "COCV610106HMNNHR00",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 59206,
+      "name": "GARCIA ROJAS Conrrado",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1979-12-09",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "GARC791209HNTRJN02",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "La Yesca",
+          "state": "Nayarit",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59207,
+      "name": "DOMINGUEZ AGRAZ Maclovio",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1988-07-31",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "DOAM880731HJCMGC08",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 59208,
+      "name": "MEZA ESPINOSA Carlos Vidal",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1984-10-23",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "MEEC841023HJCZSR08",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 59209,
+      "name": "PARRA MARMOLEJO Salvador Ulises",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1989-09-12",
+      "nationalities": [],
+      "aliases": [
+        "Chavillo"
+      ],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "PAMS890912HNTRRL07",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Ixtlan del Rio",
+          "state": "Nayarit",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59210,
+      "name": "ISIORDIA MARQUEZ Jorge Luis",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1976-03-08",
+      "nationalities": [],
+      "aliases": [
+        "Jordi",
+        "Yorsh"
+      ],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "IIMJ760308HNTSRR04",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "La Yesca",
+          "state": "Nayarit",
+          "country": "MX"
+        },
+        {
+          "city": "Tepic",
+          "state": "Nayarit",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59211,
+      "name": "LARIOS GARCIA Martin",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1974-11-11",
+      "nationalities": [],
+      "aliases": [
+        "Manotas"
+      ],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "LAGM741111HJCRRR07",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Tecalitlan",
+          "state": "Jalisco",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59212,
+      "name": "MARMOLEJO CARMONA Edgar Eduardo",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1985-08-12",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "MACE850812HNTRRD01",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Ixtlan del Rio",
+          "state": "Nayarit",
+          "country": "MX"
+        }
+      ]
+    },
+    {
+      "uid": 59213,
+      "name": "RIVERA NAVARRO Nicolas",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059",
+        "SDGT"
+      ],
+      "countries": [
+        "MX"
+      ],
+      "list_type": "SDN",
+      "dob": "1972-08-17",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "C.U.R.P.",
+          "number": "RINN720817HNTVVC01",
+          "country": "Mexico"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Xalisco",
+          "state": "Nayarit",
+          "country": "MX"
+        }
+      ]
+    }
+  ],
+  "removals": [],
+  "updates": [
+    {
+      "uid": 35939,
+      "name": "FLORES MENDOZA Severo",
+      "changes": {
+        "programs": {
+          "old": [
+            "ILLICIT-DRUGS-EO14059"
+          ],
+          "new": [
+            "ILLICIT-DRUGS-EO14059",
+            "SDGT"
+          ]
+        }
+      }
+    }
+  ]
+}
