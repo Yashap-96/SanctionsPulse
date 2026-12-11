@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-11",
+  "period": "2026-12-11",
+  "summary": {
+    "added": 2,
+    "removed": 0,
+    "updated": 0
+  },
+  "additions": [
+    {
+      "uid": 59360,
+      "name": "al-Awlaki Sa'ad bin Atef",
+      "entry_type": "Individual",
+      "programs": [
+        "SDGT"
+      ],
+      "countries": [
+        "YE"
+      ],
+      "list_type": "SDN",
+      "dob": "1979-02-01",
+      "nationalities": [],
+      "aliases": [
+        "\u0627\u0644\u0639\u0648\u0644\u0642\u064a \u0633\u0639\u062f \u0628\u0646 \u0639\u0627\u0637\u0641",
+        "al-'Atiqi al-'Awlaqi Sa'd Muhammad 'Ali 'Atif"
+      ],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "02564084",
+          "country": "Yemen"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "As Sa'id District",
+          "state": "Shabwa Governorate",
+          "country": "YE"
+        }
+      ]
+    },
+    {
+      "uid": 59361,
+      "name": "al-Qosi Ibrahim Ahmed Mahmoud",
+      "entry_type": "Individual",
+      "programs": [
+        "SDGT"
+      ],
+      "countries": [
+        "YE"
+      ],
+      "list_type": "SDN",
+      "dob": "1960-07-03",
+      "nationalities": [],
+      "aliases": [
+        "\u0627\u0644\u0642\u0648\u0635\u064a \u0625\u0628\u0631\u0627\u0647\u064a\u0645 \u0623\u062d\u0645\u062f \u0645\u062d\u0645\u0648\u062f",
+        "al-Sudani Khubayb",
+        "al-Sudani Abu Khubaib"
+      ],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Ma'rib",
+          "state": "Ma'rib Governorate",
+          "country": "YE"
+        }
+      ]
+    }
+  ],
+  "removals": [],
+  "updates": []
+}

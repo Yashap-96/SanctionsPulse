@@ -151,7 +151,7 @@
       "GLOMAG",
       "VENEZUELA-EO13850"
     ],
-    "daily_added": 33,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "FR": {
@@ -703,8 +703,8 @@
     "daily_removed": 0
   },
   "YE": {
-    "total": 138,
-    "sdn": 138,
+    "total": 140,
+    "sdn": 140,
     "consolidated": 0,
     "programs": [
       "SDGT",
@@ -715,7 +715,7 @@
       "IRGC",
       "GLOMAG"
     ],
-    "daily_added": 0,
+    "daily_added": 2,
     "daily_removed": 0
   },
   "AT": {
