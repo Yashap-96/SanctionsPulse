@@ -1771,8 +1771,8 @@
     "daily_removed": 0
   },
   "KH": {
-    "total": 183,
-    "sdn": 183,
+    "total": 190,
+    "sdn": 190,
     "consolidated": 0,
     "programs": [
       "SDGT",
@@ -1780,7 +1780,7 @@
       "TCO",
       "CYBER4"
     ],
-    "daily_added": 0,
+    "daily_added": 7,
     "daily_removed": 0
   },
   "XK": {
@@ -2420,16 +2420,17 @@
     "daily_removed": 0
   },
   "LA": {
-    "total": 9,
-    "sdn": 9,
+    "total": 10,
+    "sdn": 10,
     "consolidated": 0,
     "programs": [
       "TCO",
       "DPRK2",
       "DPRK3",
-      "DPRK4"
+      "DPRK4",
+      "CYBER4"
     ],
-    "daily_added": 0,
+    "daily_added": 1,
     "daily_removed": 0
   },
   "BF": {

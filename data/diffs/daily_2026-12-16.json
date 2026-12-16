@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-16",
+  "period": "2026-12-16",
+  "summary": {
+    "added": 8,
+    "removed": 0,
+    "updated": 0
+  },
+  "additions": [
+    {
+      "uid": 59321,
+      "name": "LEAP SOMNANG SECURITY CO., LTD.",
+      "entry_type": "Entity",
+      "programs": [
+        "CYBER4"
+      ],
+      "countries": [
+        "KH"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Company Number",
+          "number": "00017567",
+          "country": "Cambodia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "1640E0, F, Krang Angkrang, Krang Tnong",
+          "city": "Por Sen Chey",
+          "state": "Phnom Penh",
+          "country": "KH"
+        }
+      ]
+    },
+    {
+      "uid": 59323,
+      "name": "Sophat Ban",
+      "entry_type": "Individual",
+      "programs": [
+        "CYBER4"
+      ],
+      "countries": [
+        "KH"
+      ],
+      "list_type": "SDN",
+      "dob": "1978-04-03",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "National ID No.",
+          "number": "010855954",
+          "country": "Cambodia"
+        },
+        {
+          "type": "Passport",
+          "number": "N02977631",
+          "country": "Cambodia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "House 1640EO, Street F, Sangkat Krang Thnong",
+          "city": "Khan Sensok",
+          "state": "Phnom Penh",
+          "postal_code": "120804",
+          "country": "KH"
+        }
+      ]
+    },
+    {
+      "uid": 59327,
+      "name": "Kimleap Phat",
+      "entry_type": "Individual",
+      "programs": [
+        "CYBER4"
+      ],
+      "countries": [
+        "KH"
+      ],
+      "list_type": "SDN",
+      "dob": "1993-11-04",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "National ID No.",
+          "number": "011303657",
+          "country": "Cambodia"
+        },
+        {
+          "type": "Passport",
+          "number": "N02192729",
+          "country": "Cambodia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "House D100, Street Maha D, Sangkat Kraing Thnong",
+          "city": "Khan Sensok",
+          "state": "Phnom Penh",
+          "postal_code": "120804",
+          "country": "KH"
+        }
+      ]
+    },
+    {
+      "uid": 59331,
+      "name": "SECURITY RESPONSE CAMBODIA CO., LTD.",
+      "entry_type": "Entity",
+      "programs": [
+        "CYBER4"
+      ],
+      "countries": [
+        "KH"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Company Number",
+          "number": "00064265",
+          "country": "Cambodia"
+        },
+        {
+          "type": "Tax ID No.",
+          "number": "K002-902204041",
+          "country": "Cambodia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Panda Tower TK, Floor 2-2A, Phum 10, Boeng Kak Muoy",
+          "city": "Tuol Kouk",
+          "state": "Phnom Penh",
+          "postal_code": "12151",
+          "country": "KH"
+        }
+      ]
+    },
+    {
+      "uid": 59336,
+      "name": "BEST CAMBODIA SECURITY SERVICE CO., LTD.",
+      "entry_type": "Entity",
+      "programs": [
+        "CYBER4"
+      ],
+      "countries": [
+        "KH"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "BCS"
+      ],
+      "ids": [
+        {
+          "type": "Company Number",
+          "number": "00015731",
+          "country": "Cambodia"
+        },
+        {
+          "type": "Tax ID No.",
+          "number": "K005-100057357",
+          "country": "Cambodia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Phnom Penh Thmei",
+          "city": "Sen Sok",
+          "state": "Phnom Penh",
+          "country": "KH"
+        },
+        {
+          "address1": "Phum Bavet Kandal",
+          "city": "Krong Bavet",
+          "state": "Svay Rieng Province",
+          "country": "KH"
+        }
+      ]
+    },
+    {
+      "uid": 59362,
+      "name": "ZD SECURITY CO., LTD.",
+      "entry_type": "Entity",
+      "programs": [
+        "CYBER4"
+      ],
+      "countries": [
+        "KH"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "BIC SECURITY"
+      ],
+      "ids": [
+        {
+          "type": "Company Number",
+          "number": "00039788",
+          "country": "Cambodia"
+        },
+        {
+          "type": "Tax ID No.",
+          "number": "K002-901904152",
+          "country": "Cambodia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Tuol Sangkae",
+          "city": "Ruessei Kaev",
+          "state": "Phnom Penh",
+          "country": "KH"
+        }
+      ]
+    },
+    {
+      "uid": 59363,
+      "name": "DARA SECURITY SERVICE CO., LTD.",
+      "entry_type": "Entity",
+      "programs": [
+        "CYBER4"
+      ],
+      "countries": [
+        "KH"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Company Number",
+          "number": "00044158",
+          "country": "Cambodia"
+        },
+        {
+          "type": "Tax ID No.",
+          "number": "B116-901905899",
+          "country": "Cambodia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Khnar, Chreav",
+          "city": "Siem Reap",
+          "state": "Siem Reap",
+          "postal_code": "17256",
+          "country": "KH"
+        }
+      ]
+    },
+    {
+      "uid": 59396,
+      "name": "Laos Mobile Communications Sole Co Ltd",
+      "entry_type": "Entity",
+      "programs": [
+        "CYBER4"
+      ],
+      "countries": [
+        "LA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Company Number",
+          "number": "0100027433",
+          "country": "Laos"
+        },
+        {
+          "type": "Tax ID No.",
+          "number": "347121065000",
+          "country": "Laos"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Dongnaxok-Nua Village",
+          "address2": "Sikohottabong",
+          "city": "Vientiane",
+          "country": "LA"
+        }
+      ]
+    }
+  ],
+  "removals": [],
+  "updates": []
+}
