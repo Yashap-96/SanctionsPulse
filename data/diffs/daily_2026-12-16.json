@@ -2,244 +2,614 @@
   "date": "2026-12-16",
   "period": "2026-12-16",
   "summary": {
-    "added": 8,
-    "removed": 0,
+    "added": 24,
+    "removed": 49,
     "updated": 0
   },
   "additions": [
     {
-      "uid": 59321,
-      "name": "LEAP SOMNANG SECURITY CO., LTD.",
-      "entry_type": "Entity",
-      "programs": [
-        "CYBER4"
-      ],
-      "countries": [
-        "KH"
-      ],
-      "list_type": "SDN",
-      "dob": null,
-      "nationalities": [],
-      "aliases": [],
-      "ids": [
-        {
-          "type": "Company Number",
-          "number": "00017567",
-          "country": "Cambodia"
-        }
-      ],
-      "crypto_wallets": [],
-      "addresses": [
-        {
-          "address1": "1640E0, F, Krang Angkrang, Krang Tnong",
-          "city": "Por Sen Chey",
-          "state": "Phnom Penh",
-          "country": "KH"
-        }
-      ]
-    },
-    {
-      "uid": 59323,
-      "name": "Sophat Ban",
+      "uid": 56444,
+      "name": "Whyms Khadaff Travaldo",
       "entry_type": "Individual",
       "programs": [
-        "CYBER4"
+        "ILLICIT-DRUGS-EO14059"
       ],
       "countries": [
-        "KH"
+        "BS"
       ],
       "list_type": "SDN",
-      "dob": "1978-04-03",
+      "dob": "1986-03-27",
       "nationalities": [],
       "aliases": [],
       "ids": [
         {
-          "type": "National ID No.",
-          "number": "010855954",
-          "country": "Cambodia"
-        },
-        {
           "type": "Passport",
-          "number": "N02977631",
-          "country": "Cambodia"
+          "number": "ER0217158",
+          "country": "Bahamas, The"
         }
       ],
       "crypto_wallets": [],
-      "addresses": [
-        {
-          "address1": "House 1640EO, Street F, Sangkat Krang Thnong",
-          "city": "Khan Sensok",
-          "state": "Phnom Penh",
-          "postal_code": "120804",
-          "country": "KH"
-        }
-      ]
+      "addresses": []
     },
     {
-      "uid": 59327,
-      "name": "Kimleap Phat",
+      "uid": 56522,
+      "name": "Delancy Domonick Cordell",
       "entry_type": "Individual",
       "programs": [
-        "CYBER4"
+        "ILLICIT-DRUGS-EO14059"
       ],
       "countries": [
-        "KH"
+        "BS"
       ],
       "list_type": "SDN",
-      "dob": "1993-11-04",
+      "dob": "1988-06-03",
       "nationalities": [],
       "aliases": [],
       "ids": [
-        {
-          "type": "National ID No.",
-          "number": "011303657",
-          "country": "Cambodia"
-        },
         {
           "type": "Passport",
-          "number": "N02192729",
-          "country": "Cambodia"
+          "number": "AA242279",
+          "country": "Bahamas, The"
         }
       ],
       "crypto_wallets": [],
-      "addresses": [
-        {
-          "address1": "House D100, Street Maha D, Sangkat Kraing Thnong",
-          "city": "Khan Sensok",
-          "state": "Phnom Penh",
-          "postal_code": "120804",
-          "country": "KH"
-        }
-      ]
+      "addresses": []
     },
     {
-      "uid": 59331,
-      "name": "SECURITY RESPONSE CAMBODIA CO., LTD.",
-      "entry_type": "Entity",
+      "uid": 56523,
+      "name": "Ferguson Darren Arthur",
+      "entry_type": "Individual",
       "programs": [
-        "CYBER4"
+        "ILLICIT-DRUGS-EO14059"
       ],
       "countries": [
-        "KH"
+        "BS"
       ],
       "list_type": "SDN",
-      "dob": null,
+      "dob": "1970-08-13",
+      "nationalities": [],
+      "aliases": [
+        "Hubba"
+      ],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "AA300114",
+          "country": "Bahamas, The"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 56524,
+      "name": "Scavella Joshua McDonald",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS"
+      ],
+      "list_type": "SDN",
+      "dob": "1978-11-06",
+      "nationalities": [],
+      "aliases": [
+        "Cow"
+      ],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 56525,
+      "name": "Davis Riccardo Adolphus",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS"
+      ],
+      "list_type": "SDN",
+      "dob": "1965-12-19",
       "nationalities": [],
       "aliases": [],
       "ids": [
         {
-          "type": "Company Number",
-          "number": "00064265",
-          "country": "Cambodia"
-        },
-        {
-          "type": "Tax ID No.",
-          "number": "K002-902204041",
-          "country": "Cambodia"
+          "type": "Passport",
+          "number": "AA092977",
+          "country": "Bahamas, The"
         }
       ],
       "crypto_wallets": [],
-      "addresses": [
-        {
-          "address1": "Panda Tower TK, Floor 2-2A, Phum 10, Boeng Kak Muoy",
-          "city": "Tuol Kouk",
-          "state": "Phnom Penh",
-          "postal_code": "12151",
-          "country": "KH"
-        }
-      ]
+      "addresses": []
     },
     {
-      "uid": 59336,
-      "name": "BEST CAMBODIA SECURITY SERVICE CO., LTD.",
-      "entry_type": "Entity",
+      "uid": 56526,
+      "name": "Symonette Prince Albert",
+      "entry_type": "Individual",
       "programs": [
-        "CYBER4"
+        "ILLICIT-DRUGS-EO14059"
       ],
       "countries": [
-        "KH"
+        "BS"
+      ],
+      "list_type": "SDN",
+      "dob": "1972-11-21",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "ER0123446",
+          "country": "Bahamas, The"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 56528,
+      "name": "Top Notch Builders Limited",
+      "entry_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS"
       ],
       "list_type": "SDN",
       "dob": null,
       "nationalities": [],
       "aliases": [
-        "BCS"
+        "Top Notch Builders and Heavy Equipment"
       ],
       "ids": [
         {
-          "type": "Company Number",
-          "number": "00015731",
-          "country": "Cambodia"
-        },
-        {
           "type": "Tax ID No.",
-          "number": "K005-100057357",
-          "country": "Cambodia"
+          "number": "101-720-250",
+          "country": "Bahamas, The"
         }
       ],
       "crypto_wallets": [],
       "addresses": [
         {
-          "address1": "Phnom Penh Thmei",
-          "city": "Sen Sok",
-          "state": "Phnom Penh",
-          "country": "KH"
-        },
-        {
-          "address1": "Phum Bavet Kandal",
-          "city": "Krong Bavet",
-          "state": "Svay Rieng Province",
-          "country": "KH"
+          "city": "Nassau",
+          "country": "BS"
         }
       ]
     },
     {
-      "uid": 59362,
-      "name": "ZD SECURITY CO., LTD.",
+      "uid": 56529,
+      "name": "PPP INVESTMENTS AND CONSTRUCTION CO. LTD",
       "entry_type": "Entity",
       "programs": [
-        "CYBER4"
+        "ILLICIT-DRUGS-EO14059"
       ],
       "countries": [
-        "KH"
+        "BS"
       ],
       "list_type": "SDN",
       "dob": null,
       "nationalities": [],
       "aliases": [
-        "BIC SECURITY"
+        "Triple P Investments",
+        "PPP INVESTMENTS & CONSTRUCTION CO. LTD"
       ],
       "ids": [
         {
-          "type": "Company Number",
-          "number": "00039788",
-          "country": "Cambodia"
-        },
-        {
           "type": "Tax ID No.",
-          "number": "K002-901904152",
-          "country": "Cambodia"
+          "number": "104-376-434",
+          "country": "Bahamas, The"
         }
       ],
       "crypto_wallets": [],
       "addresses": [
         {
-          "address1": "Tuol Sangkae",
-          "city": "Ruessei Kaev",
-          "state": "Phnom Penh",
-          "country": "KH"
+          "city": "Nassau",
+          "country": "BS"
         }
       ]
     },
     {
-      "uid": 59363,
-      "name": "DARA SECURITY SERVICE CO., LTD.",
-      "entry_type": "Entity",
+      "uid": 56530,
+      "name": "Hield Samson Robert",
+      "entry_type": "Individual",
       "programs": [
-        "CYBER4"
+        "ILLICIT-DRUGS-EO14059"
       ],
       "countries": [
-        "KH"
+        "BS"
+      ],
+      "list_type": "SDN",
+      "dob": "1963-08-06",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "ER0069671",
+          "country": "Bahamas, The"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Nassau",
+          "country": "BS"
+        }
+      ]
+    },
+    {
+      "uid": 56531,
+      "name": "Bowe Alecia Shawjuan",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS"
+      ],
+      "list_type": "SDN",
+      "dob": "1971-12-28",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "AA034904",
+          "country": "Bahamas, The"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Nassau",
+          "country": "BS"
+        }
+      ]
+    },
+    {
+      "uid": 56532,
+      "name": "BOWEPARTNERS AND ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL AND ATTORNEYS-AT-LAW",
+      "entry_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "BowePartners & Associates",
+        "BOWEPARTNERS & ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL & ATTORNEYS-AT-LAW"
+      ],
+      "ids": [
+        {
+          "type": "Tax ID No.",
+          "number": "100-838-518",
+          "country": "Bahamas, The"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Nassau",
+          "country": "BS"
+        }
+      ]
+    },
+    {
+      "uid": 56533,
+      "name": "BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED",
+      "entry_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "BOWEPARTNERS & ASSOCIATES CORPORATE SERVICES LIMITED"
+      ],
+      "ids": [
+        {
+          "type": "Tax ID No.",
+          "number": "100-829-684",
+          "country": "Bahamas, The"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Nassau",
+          "country": "BS"
+        }
+      ]
+    },
+    {
+      "uid": 56534,
+      "name": "COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD",
+      "entry_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "COMPLETE CONSTRUCTION INVESTMENT & DEVELOPMENT CO. LTD"
+      ],
+      "ids": [
+        {
+          "type": "Tax ID No.",
+          "number": "118-027-384",
+          "country": "Bahamas, The"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Nassau",
+          "country": "BS"
+        }
+      ]
+    },
+    {
+      "uid": 56652,
+      "name": "Bowe Jr. Mario Alexander",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS"
+      ],
+      "list_type": "SDN",
+      "dob": "1987-11-28",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "ER0164027",
+          "country": "Bahamas, The"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Nassau",
+          "country": "BS"
+        }
+      ]
+    },
+    {
+      "uid": 56653,
+      "name": "Medina Marmolejo Ricardo",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS",
+        "CO"
+      ],
+      "list_type": "SDN",
+      "dob": "1959-05-17",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "AO884336",
+          "country": "Colombia"
+        },
+        {
+          "type": "Cedula No.",
+          "number": "19388284",
+          "country": "Colombia"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Nassau",
+          "country": "BS"
+        }
+      ]
+    },
+    {
+      "uid": 56654,
+      "name": "Oliver Elvis Elkana",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS"
+      ],
+      "list_type": "SDN",
+      "dob": "1975-01-22",
+      "nationalities": [],
+      "aliases": [
+        "War"
+      ],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "ER0184316",
+          "country": "Bahamas, The"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Freeport",
+          "country": "BS"
+        }
+      ]
+    },
+    {
+      "uid": 56732,
+      "name": "Smith Pedro Vincent",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS"
+      ],
+      "list_type": "SDN",
+      "dob": "1969-06-09",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "R161243",
+          "country": "Bahamas, The"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 56734,
+      "name": "Ellis Sheikh Vashon",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS"
+      ],
+      "list_type": "SDN",
+      "dob": "1976-05-26",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 56736,
+      "name": "Davidson Danny",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "JM"
+      ],
+      "list_type": "SDN",
+      "dob": "1950-02-24",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "1541964",
+          "country": "Jamaica"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 56738,
+      "name": "Seymour Vandyke",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS"
+      ],
+      "list_type": "SDN",
+      "dob": "1967-05-15",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 56739,
+      "name": "Seymour Raleigh",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS"
+      ],
+      "list_type": "SDN",
+      "dob": "1971-01-18",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 56741,
+      "name": "Bassett Dwayne Andrew",
+      "entry_type": "Individual",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS"
+      ],
+      "list_type": "SDN",
+      "dob": "1981-10-03",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "AA039888",
+          "country": "Bahamas, The"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 59352,
+      "name": "C6-JET",
+      "entry_type": "Aircraft",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 59353,
+      "name": "K.W. PAVING LTD.",
+      "entry_type": "Entity",
+      "programs": [
+        "ILLICIT-DRUGS-EO14059"
+      ],
+      "countries": [
+        "BS"
       ],
       "list_type": "SDN",
       "dob": null,
@@ -247,64 +617,1332 @@
       "aliases": [],
       "ids": [
         {
-          "type": "Company Number",
-          "number": "00044158",
-          "country": "Cambodia"
-        },
-        {
           "type": "Tax ID No.",
-          "number": "B116-901905899",
-          "country": "Cambodia"
+          "number": "100-461-084",
+          "country": "Bahamas, The"
         }
       ],
       "crypto_wallets": [],
       "addresses": [
         {
-          "address1": "Khnar, Chreav",
-          "city": "Siem Reap",
-          "state": "Siem Reap",
-          "postal_code": "17256",
-          "country": "KH"
-        }
-      ]
-    },
-    {
-      "uid": 59396,
-      "name": "Laos Mobile Communications Sole Co Ltd",
-      "entry_type": "Entity",
-      "programs": [
-        "CYBER4"
-      ],
-      "countries": [
-        "LA"
-      ],
-      "list_type": "SDN",
-      "dob": null,
-      "nationalities": [],
-      "aliases": [],
-      "ids": [
-        {
-          "type": "Company Number",
-          "number": "0100027433",
-          "country": "Laos"
-        },
-        {
-          "type": "Tax ID No.",
-          "number": "347121065000",
-          "country": "Laos"
-        }
-      ],
-      "crypto_wallets": [],
-      "addresses": [
-        {
-          "address1": "Dongnaxok-Nua Village",
-          "address2": "Sikohottabong",
-          "city": "Vientiane",
-          "country": "LA"
+          "city": "Nassau",
+          "country": "BS"
         }
       ]
     }
   ],
-  "removals": [],
+  "removals": [
+    {
+      "uid": 18939,
+      "name": "Waked Money Laundering Organization",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 18940,
+      "name": "WAKED HATUM Nidal Ahmed",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": "1971-07-26",
+      "nationalities": [],
+      "aliases": [
+        "WAKED HATOUM Nidal"
+      ],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "1000272479",
+          "country": "Panama"
+        },
+        {
+          "type": "Passport",
+          "number": "AAI105713",
+          "country": "Spain"
+        },
+        {
+          "type": "National ID No.",
+          "number": "0662764600",
+          "country": "Spain"
+        },
+        {
+          "type": "Cedula No.",
+          "number": "N-19-680",
+          "country": "Panama"
+        },
+        {
+          "type": "National ID No.",
+          "number": "A06627646N",
+          "country": "Spain"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 18941,
+      "name": "Waked Fares Abdul Mohamed",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": "1949-12-19",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "1640816",
+          "country": "Panama"
+        },
+        {
+          "type": "Cedula No.",
+          "number": "N-19-804",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 18942,
+      "name": "Waked Hatum Gazy",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": "1973-09-17",
+      "nationalities": [],
+      "aliases": [
+        "Waked Hatum Ghazi"
+      ],
+      "ids": [
+        {
+          "type": "Cedula No.",
+          "number": "N-19624",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 18943,
+      "name": "Waked Hatum Jalal Ahmed",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": "1976-10-18",
+      "nationalities": [],
+      "aliases": [
+        "WAKED HATOUM Jalal"
+      ],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "0091672",
+          "country": "Panama"
+        },
+        {
+          "type": "Cedula No.",
+          "number": "3-700-2344",
+          "country": "Panama"
+        },
+        {
+          "type": "Passport",
+          "number": "1426177",
+          "country": "Panama"
+        },
+        {
+          "type": "Passport",
+          "number": "1706460",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 18944,
+      "name": "Waked Hatum Ali",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": "1972-08-28",
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "Cedula No.",
+          "number": "N-19-612",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 18950,
+      "name": "VIDA PANAMA (ZONA LIBRE) S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "238590056210046",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Enrique A. Jimenez y Calle 16",
+          "address2": "Zona Libre de Colon",
+          "city": "Colon",
+          "country": "PA"
+        }
+      ]
+    },
+    {
+      "uid": 18951,
+      "name": "GRUPO WISA, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "BO",
+        "BZ",
+        "CO",
+        "CR",
+        "GT",
+        "HN",
+        "MX",
+        "NI",
+        "PA",
+        "SV",
+        "UY"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "La Riviera"
+      ],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "645451-1-458900",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Calle 15 entre Avenida Santa Isabel y Avenida Roosevelt",
+          "address2": "Zona Libre de Colon",
+          "city": "Colon",
+          "country": "PA"
+        },
+        {
+          "address1": "Torre Generali",
+          "address2": "Piso 11 y 12",
+          "address3": "Calle 54 Este y Avenida Samuel Lewis",
+          "city": "Panama",
+          "country": "PA"
+        }
+      ]
+    },
+    {
+      "uid": 18952,
+      "name": "GRUPO W S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "HOMETEK"
+      ],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "4067941425327",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Pueblo Nuevo Calle 22 Edificio La Galera Local 8",
+          "city": "Panama",
+          "country": "PA"
+        }
+      ]
+    },
+    {
+      "uid": 19130,
+      "name": "WAKED DARWICH Mohamed Abdo",
+      "entry_type": "Individual",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": "1977-08-30",
+      "nationalities": [],
+      "aliases": [
+        "WAKED DARWICH Hamudi"
+      ],
+      "ids": [
+        {
+          "type": "Cedula No.",
+          "number": "N-19-828",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19144,
+      "name": "GRUPO CIMA PANAMA, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "408392-1-425571",
+          "country": "Panama"
+        },
+        {
+          "type": "RUC #",
+          "number": "425571-1-408392",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Calle 15 Y Avenida Roosevelt",
+          "city": "Colon Free Zone",
+          "country": "PA"
+        },
+        {
+          "address1": "PO Box 3294",
+          "city": "Panama City",
+          "country": "PA"
+        }
+      ]
+    },
+    {
+      "uid": 19146,
+      "name": "INMOBILIARIA ROYPAL, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "46966-79-305611",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19147,
+      "name": "FELIX B. MADURO S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "811226-1-498041",
+          "country": "Panama"
+        },
+        {
+          "type": "RUC #",
+          "number": "78-273-13798",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19149,
+      "name": "PANLI HOLDINGS, INC.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "144868-1-384842",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19150,
+      "name": "NARANJO ABAJO, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "657-564-1462",
+          "country": "Panama"
+        },
+        {
+          "type": "RUC #",
+          "number": "657-564-14620",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19151,
+      "name": "SOHO DEVELOPERS, INC.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "2046910-1-747341",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19155,
+      "name": "XZACT, INC.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "697297-1-467988",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19156,
+      "name": "ALBORADA S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "63628-51-355574",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19157,
+      "name": "ALBORADA GARDENS, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "1992533-1-738897",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19158,
+      "name": "HOTELERA MUNDIAL, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "22515-10-201355",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19159,
+      "name": "V.P. PROPERTIES, INC.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "2088592-1-754706",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19161,
+      "name": "SEGOVIA IMPORT & EXPORT CORP.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "SEGOVIA IMPORT AND EXPORT CORP."
+      ],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "1153864-1-572287",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19162,
+      "name": "PANAMA-CHILE INTERNACIONAL, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "883961-1-511666",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19165,
+      "name": "PLAZA MILENIO, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "MILLENNIUM PLAZA, S.A."
+      ],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "15280-1-366202",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19167,
+      "name": "BIENES RAICES DEL CARIBE, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "72212-1-374180",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19168,
+      "name": "CACIQUE 1 S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "155598483-2-2015",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19170,
+      "name": "LA GRAN VIA ZONA LIBRE, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "26025-152-221903",
+          "country": "Panama"
+        },
+        {
+          "type": "RUC #",
+          "number": "26025-152-221909",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19172,
+      "name": "RESIDENCIAL CANAL VIEW, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "22723-133-202910",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19174,
+      "name": "INMOBILIARIA J & M CORP",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "INMOBILIARIA J AND M CORP"
+      ],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "884675-1-511785",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19175,
+      "name": "NUTRISHOP, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "1013362-1-538789",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19176,
+      "name": "SISTEMA CORESCO, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "59784-2-345231",
+          "country": "Panama"
+        },
+        {
+          "type": "RUC #",
+          "number": "1776589-1-345231",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19178,
+      "name": "INVERSIONES LDT, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "40136-117-278301",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19179,
+      "name": "SERVICIO DE EQUIPO RODANTE INCORPORADO",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "SER INC."
+      ],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "16143-166-154062",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "address1": "Calle 16 y Ave. Roosevelt Edif. Vida Panama",
+          "address2": "Zona Libre",
+          "city": "Colon",
+          "country": "PA"
+        },
+        {
+          "address1": "P.O. Box No. 1578",
+          "address2": "Zona Libre",
+          "city": "Colon",
+          "country": "PA"
+        }
+      ]
+    },
+    {
+      "uid": 19180,
+      "name": "MALALA 786, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "2300164-1-789790",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19182,
+      "name": "WAYSIDE CORPORATION",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "10415-108-106338",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19183,
+      "name": "GLENDOR FINANCE S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "2041747-1-746484",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19184,
+      "name": "LA RIVIERA, PANAMA, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "556399-1-444264",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19186,
+      "name": "WAREHOUSE OUTLETS, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "61872-33-350508",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19187,
+      "name": "TROLL PROPERTIES, INC.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "991715-1-534344",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19188,
+      "name": "INMOBILIARIA MULTI-TIENDAS, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "1008619-1-537654",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19190,
+      "name": "DISTRIBUIDORA MARBELLA, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "11542-26-115837",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19193,
+      "name": "LAGUNA MAR INTERNACIONAL, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "212214-1-397111",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19194,
+      "name": "VISION 20-20, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "2107640-1-757913",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19195,
+      "name": "GRUPO CEDRO PANAMA S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "2039933-1-746238",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19198,
+      "name": "ADJUSTMENT BUSINESS CORP.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "264715-1-405109",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19199,
+      "name": "MEDAL INVERSIONES, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "62962-44-353646",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19202,
+      "name": "DESARROLLO URBANISTICO DEL ATLANTICO, S.A.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [
+        "D.U.A.S.A."
+      ],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "30564-13-239335",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 19308,
+      "name": "WESTLINE ENTERPRISES, INC.",
+      "entry_type": "Entity",
+      "programs": [
+        "SDNTK"
+      ],
+      "countries": [
+        "PA"
+      ],
+      "list_type": "SDN",
+      "dob": null,
+      "nationalities": [],
+      "aliases": [],
+      "ids": [
+        {
+          "type": "RUC #",
+          "number": "1351606-1-617448",
+          "country": "Panama"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": []
+    },
+    {
+      "uid": 40205,
+      "name": "Kim Myong Chol",
+      "entry_type": "Individual",
+      "programs": [
+        "DPRK3"
+      ],
+      "countries": [
+        "FR"
+      ],
+      "list_type": "SDN",
+      "dob": "1972-05-12",
+      "nationalities": [],
+      "aliases": [
+        "Kim Myo'ng-Ch'o'l"
+      ],
+      "ids": [
+        {
+          "type": "Passport",
+          "number": "836210080",
+          "country": "Korea, North"
+        }
+      ],
+      "crypto_wallets": [],
+      "addresses": [
+        {
+          "city": "Paris",
+          "country": "FR"
+        }
+      ]
+    }
+  ],
   "updates": []
 }

@@ -33,11 +33,11 @@
     {
       "code": "SDNTK",
       "name": "Narcotics Kingpin",
-      "entry_count_sdn": 1347,
+      "entry_count_sdn": 1299,
       "entry_count_consolidated": 0,
       "last_updated": "2026-12-16",
       "daily_added": 0,
-      "daily_removed": 0,
+      "daily_removed": 48,
       "description": "Targets the most significant foreign narcotics kingpins and their networks under the Kingpin Act."
     },
     {
@@ -63,10 +63,10 @@
     {
       "code": "ILLICIT-DRUGS-EO14059",
       "name": "Illicit Drug Trade",
-      "entry_count_sdn": 840,
+      "entry_count_sdn": 864,
       "entry_count_consolidated": 1,
       "last_updated": "2026-12-16",
-      "daily_added": 0,
+      "daily_added": 24,
       "daily_removed": 0,
       "description": "Targets international traffickers of illicit drugs including fentanyl and synthetic opioids."
     },
@@ -203,11 +203,11 @@
     {
       "code": "DPRK3",
       "name": "North Korea Additional",
-      "entry_count_sdn": 164,
+      "entry_count_sdn": 163,
       "entry_count_consolidated": 0,
       "last_updated": "2026-12-16",
       "daily_added": 0,
-      "daily_removed": 0,
+      "daily_removed": 1,
       "description": "Additional sanctions on North Korea addressing continued provocative actions and WMD proliferation."
     },
     {
@@ -306,7 +306,7 @@
       "entry_count_sdn": 110,
       "entry_count_consolidated": 0,
       "last_updated": "2026-12-16",
-      "daily_added": 8,
+      "daily_added": 0,
       "daily_removed": 0,
       "description": "Targets malicious cyber activities against U.S. critical infrastructure and government networks."
     },

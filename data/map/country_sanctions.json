@@ -113,8 +113,8 @@
     "daily_removed": 0
   },
   "PA": {
-    "total": 156,
-    "sdn": 156,
+    "total": 115,
+    "sdn": 115,
     "consolidated": 0,
     "programs": [
       "CUBA",
@@ -135,11 +135,11 @@
       "CUBA-EO14404"
     ],
     "daily_added": 0,
-    "daily_removed": 0
+    "daily_removed": 41
   },
   "MX": {
-    "total": 1250,
-    "sdn": 1250,
+    "total": 1249,
+    "sdn": 1249,
     "consolidated": 0,
     "programs": [
       "CUBA",
@@ -152,11 +152,11 @@
       "VENEZUELA-EO13850"
     ],
     "daily_added": 0,
-    "daily_removed": 0
+    "daily_removed": 1
   },
   "FR": {
-    "total": 48,
-    "sdn": 48,
+    "total": 47,
+    "sdn": 47,
     "consolidated": 0,
     "programs": [
       "CUBA",
@@ -169,12 +169,11 @@
       "RUSSIA-EO14024",
       "NPWMD",
       "PAARSSR-EO13894",
-      "DPRK3",
       "LEBANON",
       "IRAN-EO13902"
     ],
     "daily_added": 0,
-    "daily_removed": 0
+    "daily_removed": 1
   },
   "IT": {
     "total": 82,
@@ -324,15 +323,16 @@
     "daily_removed": 0
   },
   "JM": {
-    "total": 6,
-    "sdn": 6,
+    "total": 7,
+    "sdn": 7,
     "consolidated": 0,
     "programs": [
       "CUBA",
       "SDNTK",
-      "SDGT"
+      "SDGT",
+      "ILLICIT-DRUGS-EO14059"
     ],
-    "daily_added": 0,
+    "daily_added": 1,
     "daily_removed": 0
   },
   "PE": {
@@ -557,8 +557,8 @@
       "VENEZUELA-EO13850",
       "SUDAN-EO14098"
     ],
-    "daily_added": 0,
-    "daily_removed": 0
+    "daily_added": 1,
+    "daily_removed": 1
   },
   "SY": {
     "total": 300,
@@ -1304,14 +1304,15 @@
     "daily_removed": 0
   },
   "BS": {
-    "total": 2,
-    "sdn": 2,
+    "total": 24,
+    "sdn": 24,
     "consolidated": 0,
     "programs": [
       "CUBA",
-      "RUSSIA-EO14024"
+      "RUSSIA-EO14024",
+      "ILLICIT-DRUGS-EO14059"
     ],
-    "daily_added": 0,
+    "daily_added": 22,
     "daily_removed": 0
   },
   "CL": {
@@ -1510,8 +1511,8 @@
     "daily_removed": 0
   },
   "BO": {
-    "total": 4,
-    "sdn": 4,
+    "total": 3,
+    "sdn": 3,
     "consolidated": 0,
     "programs": [
       "SDNTK",
@@ -1521,7 +1522,7 @@
       "FTO"
     ],
     "daily_added": 0,
-    "daily_removed": 0
+    "daily_removed": 1
   },
   "BY": {
     "total": 260,
@@ -1645,8 +1646,8 @@
     "daily_removed": 0
   },
   "GT": {
-    "total": 65,
-    "sdn": 65,
+    "total": 64,
+    "sdn": 64,
     "consolidated": 0,
     "programs": [
       "SDNTK",
@@ -1657,7 +1658,7 @@
       "ILLICIT-DRUGS-EO14059"
     ],
     "daily_added": 0,
-    "daily_removed": 0
+    "daily_removed": 1
   },
   "AU": {
     "total": 8,
@@ -1780,7 +1781,7 @@
       "TCO",
       "CYBER4"
     ],
-    "daily_added": 7,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "XK": {
@@ -1973,15 +1974,15 @@
     "daily_removed": 0
   },
   "CR": {
-    "total": 19,
-    "sdn": 19,
+    "total": 18,
+    "sdn": 18,
     "consolidated": 0,
     "programs": [
       "SDNTK",
       "ILLICIT-DRUGS-EO14059"
     ],
     "daily_added": 0,
-    "daily_removed": 0
+    "daily_removed": 1
   },
   "GM": {
     "total": 19,
@@ -2050,8 +2051,8 @@
     "daily_removed": 0
   },
   "HN": {
-    "total": 29,
-    "sdn": 29,
+    "total": 28,
+    "sdn": 28,
     "consolidated": 0,
     "programs": [
       "SDNTK",
@@ -2061,7 +2062,7 @@
       "ILLICIT-DRUGS-EO14059"
     ],
     "daily_added": 0,
-    "daily_removed": 0
+    "daily_removed": 1
   },
   "IL": {
     "total": 16,
@@ -2100,8 +2101,8 @@
     "daily_removed": 0
   },
   "BZ": {
-    "total": 7,
-    "sdn": 7,
+    "total": 6,
+    "sdn": 6,
     "consolidated": 0,
     "programs": [
       "SDNTK",
@@ -2111,7 +2112,7 @@
       "SDGT"
     ],
     "daily_added": 0,
-    "daily_removed": 0
+    "daily_removed": 1
   },
   "CY": {
     "total": 135,
@@ -2151,18 +2152,17 @@
     "daily_removed": 0
   },
   "SV": {
-    "total": 11,
-    "sdn": 11,
+    "total": 10,
+    "sdn": 10,
     "consolidated": 0,
     "programs": [
       "TCO",
       "SDGT",
       "FTO",
-      "SDNTK",
       "GLOMAG"
     ],
     "daily_added": 0,
-    "daily_removed": 0
+    "daily_removed": 1
   },
   "ML": {
     "total": 25,
@@ -2358,33 +2358,6 @@
     "daily_added": 0,
     "daily_removed": 0
   },
-  "NI": {
-    "total": 79,
-    "sdn": 79,
-    "consolidated": 0,
-    "programs": [
-      "SDNTK",
-      "GLOMAG",
-      "NICARAGUA",
-      "NICARAGUA-NHRAA",
-      "TCO"
-    ],
-    "daily_added": 0,
-    "daily_removed": 0
-  },
-  "UY": {
-    "total": 3,
-    "sdn": 3,
-    "consolidated": 0,
-    "programs": [
-      "SDNTK",
-      "VENEZUELA-EO13850",
-      "IFSR",
-      "NPWMD"
-    ],
-    "daily_added": 0,
-    "daily_removed": 0
-  },
   "NA": {
     "total": 3,
     "sdn": 3,
@@ -2430,7 +2403,7 @@
       "DPRK4",
       "CYBER4"
     ],
-    "daily_added": 1,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "BF": {
@@ -2464,6 +2437,19 @@
     ],
     "daily_added": 0,
     "daily_removed": 0
+  },
+  "NI": {
+    "total": 78,
+    "sdn": 78,
+    "consolidated": 0,
+    "programs": [
+      "GLOMAG",
+      "NICARAGUA",
+      "NICARAGUA-NHRAA",
+      "TCO"
+    ],
+    "daily_added": 0,
+    "daily_removed": 1
   },
   "SK": {
     "total": 16,
@@ -2503,6 +2489,18 @@
     ],
     "daily_added": 0,
     "daily_removed": 0
+  },
+  "UY": {
+    "total": 2,
+    "sdn": 2,
+    "consolidated": 0,
+    "programs": [
+      "VENEZUELA-EO13850",
+      "IFSR",
+      "NPWMD"
+    ],
+    "daily_added": 0,
+    "daily_removed": 1
   },
   "MD": {
     "total": 18,
