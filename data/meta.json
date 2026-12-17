@@ -1,11 +1,11 @@
 {
   "sdn_total": 19618,
   "consolidated_total": 486,
-  "last_updated": "2026-12-16T09:00:00Z",
-  "last_diff_date": "2026-12-16",
+  "last_updated": "2026-12-17T09:00:00Z",
+  "last_diff_date": "2026-12-17",
   "last_diff_summary": {
-    "added": 24,
-    "removed": 49,
+    "added": 0,
+    "removed": 0,
     "updated": 0
   }
 }

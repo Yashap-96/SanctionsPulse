@@ -135,7 +135,7 @@
       "CUBA-EO14404"
     ],
     "daily_added": 0,
-    "daily_removed": 41
+    "daily_removed": 0
   },
   "MX": {
     "total": 1249,
@@ -152,7 +152,7 @@
       "VENEZUELA-EO13850"
     ],
     "daily_added": 0,
-    "daily_removed": 1
+    "daily_removed": 0
   },
   "FR": {
     "total": 47,
@@ -173,7 +173,7 @@
       "IRAN-EO13902"
     ],
     "daily_added": 0,
-    "daily_removed": 1
+    "daily_removed": 0
   },
   "IT": {
     "total": 82,
@@ -332,7 +332,7 @@
       "SDGT",
       "ILLICIT-DRUGS-EO14059"
     ],
-    "daily_added": 1,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "PE": {
@@ -557,8 +557,8 @@
       "VENEZUELA-EO13850",
       "SUDAN-EO14098"
     ],
-    "daily_added": 1,
-    "daily_removed": 1
+    "daily_added": 0,
+    "daily_removed": 0
   },
   "SY": {
     "total": 300,
@@ -1312,7 +1312,7 @@
       "RUSSIA-EO14024",
       "ILLICIT-DRUGS-EO14059"
     ],
-    "daily_added": 22,
+    "daily_added": 0,
     "daily_removed": 0
   },
   "CL": {
@@ -1522,7 +1522,7 @@
       "FTO"
     ],
     "daily_added": 0,
-    "daily_removed": 1
+    "daily_removed": 0
   },
   "BY": {
     "total": 260,
@@ -1658,7 +1658,7 @@
       "ILLICIT-DRUGS-EO14059"
     ],
     "daily_added": 0,
-    "daily_removed": 1
+    "daily_removed": 0
   },
   "AU": {
     "total": 8,
@@ -1982,7 +1982,7 @@
       "ILLICIT-DRUGS-EO14059"
     ],
     "daily_added": 0,
-    "daily_removed": 1
+    "daily_removed": 0
   },
   "GM": {
     "total": 19,
@@ -2062,7 +2062,7 @@
       "ILLICIT-DRUGS-EO14059"
     ],
     "daily_added": 0,
-    "daily_removed": 1
+    "daily_removed": 0
   },
   "IL": {
     "total": 16,
@@ -2112,7 +2112,7 @@
       "SDGT"
     ],
     "daily_added": 0,
-    "daily_removed": 1
+    "daily_removed": 0
   },
   "CY": {
     "total": 135,
@@ -2162,7 +2162,7 @@
       "GLOMAG"
     ],
     "daily_added": 0,
-    "daily_removed": 1
+    "daily_removed": 0
   },
   "ML": {
     "total": 25,
@@ -2449,7 +2449,7 @@
       "TCO"
     ],
     "daily_added": 0,
-    "daily_removed": 1
+    "daily_removed": 0
   },
   "SK": {
     "total": 16,
@@ -2500,7 +2500,7 @@
       "NPWMD"
     ],
     "daily_added": 0,
-    "daily_removed": 1
+    "daily_removed": 0
   },
   "MD": {
     "total": 18,
