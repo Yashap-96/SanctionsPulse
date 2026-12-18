@@ -1,7 +1,7 @@
 {
   "CU": {
-    "total": 127,
-    "sdn": 127,
+    "total": 139,
+    "sdn": 139,
     "consolidated": 0,
     "programs": [
       "CUBA",
@@ -11,15 +11,16 @@
       "VENEZUELA-EO13850",
       "GLOMAG"
     ],
-    "daily_added": 0,
+    "daily_added": 12,
     "daily_removed": 0
   },
   "GB": {
-    "total": 195,
-    "sdn": 195,
+    "total": 199,
+    "sdn": 199,
     "consolidated": 0,
     "programs": [
       "CUBA",
+      "CUBA-EO14404",
       "IRAN",
       "SDGT",
       "IFSR",
@@ -45,7 +46,7 @@
       "CAATSA - RUSSIA",
       "IRAN-EO13846"
     ],
-    "daily_added": 0,
+    "daily_added": 4,
     "daily_removed": 0
   },
   "CH": {
@@ -113,8 +114,8 @@
     "daily_removed": 0
   },
   "PA": {
-    "total": 115,
-    "sdn": 115,
+    "total": 116,
+    "sdn": 116,
     "consolidated": 0,
     "programs": [
       "CUBA",
@@ -134,7 +135,7 @@
       "SUDAN-EO14098",
       "CUBA-EO14404"
     ],
-    "daily_added": 0,
+    "daily_added": 1,
     "daily_removed": 0
   },
   "MX": {
@@ -351,8 +352,8 @@
     "daily_removed": 0
   },
   "RU": {
-    "total": 5477,
-    "sdn": 5220,
+    "total": 5478,
+    "sdn": 5221,
     "consolidated": 257,
     "programs": [
       "CUBA",
@@ -390,9 +391,10 @@
       "SUDAN-EO14098",
       "CYBER3",
       "PAIPA",
-      "CUBA-EO14404"
+      "CUBA-EO14404",
+      "FTO"
     ],
-    "daily_added": 0,
+    "daily_added": 1,
     "daily_removed": 0
   },
   "BG": {
@@ -586,8 +588,8 @@
     "daily_removed": 0
   },
   "IR": {
-    "total": 1723,
-    "sdn": 1722,
+    "total": 1725,
+    "sdn": 1724,
     "consolidated": 1,
     "programs": [
       "IRAN",
@@ -621,7 +623,7 @@
       "ILLICIT-DRUGS-EO14059",
       "CYBER4"
     ],
-    "daily_added": 0,
+    "daily_added": 2,
     "daily_removed": 0
   },
   "AF": {
@@ -682,8 +684,8 @@
     "daily_removed": 0
   },
   "PK": {
-    "total": 171,
-    "sdn": 171,
+    "total": 172,
+    "sdn": 172,
     "consolidated": 0,
     "programs": [
       "SDGT",
@@ -699,7 +701,7 @@
       "NPWMD",
       "IFSR"
     ],
-    "daily_added": 0,
+    "daily_added": 1,
     "daily_removed": 0
   },
   "YE": {
@@ -916,8 +918,8 @@
     "daily_removed": 0
   },
   "CN": {
-    "total": 1299,
-    "sdn": 1200,
+    "total": 1300,
+    "sdn": 1201,
     "consolidated": 99,
     "programs": [
       "SDGT",
@@ -962,7 +964,7 @@
       "CMIC-EO13959",
       "PAIPA"
     ],
-    "daily_added": 0,
+    "daily_added": 1,
     "daily_removed": 0
   },
   "ET": {
@@ -995,8 +997,8 @@
     "daily_removed": 0
   },
   "IN": {
-    "total": 179,
-    "sdn": 175,
+    "total": 184,
+    "sdn": 180,
     "consolidated": 4,
     "programs": [
       "SDGT",
@@ -1014,7 +1016,7 @@
       "NPWMD",
       "SUDAN-EO14098"
     ],
-    "daily_added": 0,
+    "daily_added": 5,
     "daily_removed": 0
   },
   "IQ": {
@@ -1067,8 +1069,8 @@
     "daily_removed": 0
   },
   "TR": {
-    "total": 392,
-    "sdn": 391,
+    "total": 397,
+    "sdn": 396,
     "consolidated": 1,
     "programs": [
       "SDGT",
@@ -1091,7 +1093,7 @@
       "IRAN-EO13902",
       "CAATSA - RUSSIA"
     ],
-    "daily_added": 0,
+    "daily_added": 5,
     "daily_removed": 0
   },
   "HR": {
@@ -1331,8 +1333,8 @@
     "daily_removed": 0
   },
   "VE": {
-    "total": 254,
-    "sdn": 254,
+    "total": 253,
+    "sdn": 253,
     "consolidated": 0,
     "programs": [
       "SDGT",
@@ -1352,7 +1354,7 @@
       "ILLICIT-DRUGS-EO14059"
     ],
     "daily_added": 0,
-    "daily_removed": 0
+    "daily_removed": 1
   },
   "AE": {
     "total": 791,
@@ -1393,8 +1395,8 @@
       "PAIPA",
       "CAATSA - RUSSIA"
     ],
-    "daily_added": 0,
-    "daily_removed": 0
+    "daily_added": 1,
+    "daily_removed": 1
   },
   "DO": {
     "total": 26,
@@ -1597,8 +1599,8 @@
     "daily_removed": 0
   },
   "OM": {
-    "total": 32,
-    "sdn": 32,
+    "total": 33,
+    "sdn": 33,
     "consolidated": 0,
     "programs": [
       "SDGT",
@@ -1613,7 +1615,7 @@
       "NPWMD",
       "IRAN-EO13902"
     ],
-    "daily_added": 0,
+    "daily_added": 1,
     "daily_removed": 0
   },
   "QA": {
@@ -1724,8 +1726,8 @@
     "daily_removed": 0
   },
   "UA": {
-    "total": 244,
-    "sdn": 241,
+    "total": 245,
+    "sdn": 242,
     "consolidated": 3,
     "programs": [
       "BELARUS",
@@ -1746,9 +1748,10 @@
       "IRAN-EO13902",
       "SUDAN-EO14098",
       "IRAN-EO13846",
-      "CYBER4"
+      "CYBER4",
+      "FTO"
     ],
-    "daily_added": 0,
+    "daily_added": 1,
     "daily_removed": 0
   },
   "AW": {
@@ -2180,8 +2183,8 @@
     "daily_removed": 0
   },
   "MH": {
-    "total": 165,
-    "sdn": 165,
+    "total": 160,
+    "sdn": 160,
     "consolidated": 0,
     "programs": [
       "IRAN",
@@ -2198,7 +2201,7 @@
       "VENEZUELA-EO13850"
     ],
     "daily_added": 0,
-    "daily_removed": 0
+    "daily_removed": 5
   },
   "LR": {
     "total": 52,
