@@ -1,17 +1,11 @@
 {
-  "period_start": "2026-12-09",
-  "period_end": "2026-12-23",
+  "period_start": "2026-12-10",
+  "period_end": "2026-12-24",
   "window_days": 15,
   "total_additions": 92,
   "total_removals": 65,
   "total_updates": 2,
   "days": [
-    {
-      "date": "2026-12-09",
-      "additions": 0,
-      "removals": 0,
-      "updates": 0
-    },
     {
       "date": "2026-12-10",
       "additions": 33,
@@ -92,6 +86,12 @@
     },
     {
       "date": "2026-12-23",
+      "additions": 0,
+      "removals": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-24",
       "additions": 0,
       "removals": 0,
       "updates": 0
